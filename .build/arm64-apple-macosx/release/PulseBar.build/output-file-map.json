@@ -1,0 +1,103 @@
+{
+  "": {
+    "dependencies": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBar.build/PulseBar.d",
+    "object": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBar.build/PulseBar.o",
+    "swift-dependencies": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBar.build/master.swiftdeps"
+  },
+  "/Users/chughtai/Developer/mac_swap/Sources/PulseBar/AppDelegate.swift": {
+    "object": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBar.build/AppDelegate.swift.o",
+    "swiftmodule": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBar.build/AppDelegate~partial.swiftmodule",
+    "swift-dependencies": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBar.build/AppDelegate.swiftdeps",
+    "diagnostics": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBar.build/AppDelegate.dia"
+  },
+  "/Users/chughtai/Developer/mac_swap/Sources/PulseBar/AppModel.swift": {
+    "object": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBar.build/AppModel.swift.o",
+    "swiftmodule": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBar.build/AppModel~partial.swiftmodule",
+    "swift-dependencies": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBar.build/AppModel.swiftdeps",
+    "diagnostics": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBar.build/AppModel.dia"
+  },
+  "/Users/chughtai/Developer/mac_swap/Sources/PulseBar/Cards.swift": {
+    "object": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBar.build/Cards.swift.o",
+    "swiftmodule": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBar.build/Cards~partial.swiftmodule",
+    "swift-dependencies": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBar.build/Cards.swiftdeps",
+    "diagnostics": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBar.build/Cards.dia"
+  },
+  "/Users/chughtai/Developer/mac_swap/Sources/PulseBar/CleanerView.swift": {
+    "object": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBar.build/CleanerView.swift.o",
+    "swiftmodule": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBar.build/CleanerView~partial.swiftmodule",
+    "swift-dependencies": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBar.build/CleanerView.swiftdeps",
+    "diagnostics": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBar.build/CleanerView.dia"
+  },
+  "/Users/chughtai/Developer/mac_swap/Sources/PulseBar/Components.swift": {
+    "object": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBar.build/Components.swift.o",
+    "swiftmodule": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBar.build/Components~partial.swiftmodule",
+    "swift-dependencies": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBar.build/Components.swiftdeps",
+    "diagnostics": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBar.build/Components.dia"
+  },
+  "/Users/chughtai/Developer/mac_swap/Sources/PulseBar/DashboardView.swift": {
+    "object": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBar.build/DashboardView.swift.o",
+    "swiftmodule": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBar.build/DashboardView~partial.swiftmodule",
+    "swift-dependencies": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBar.build/DashboardView.swiftdeps",
+    "diagnostics": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBar.build/DashboardView.dia"
+  },
+  "/Users/chughtai/Developer/mac_swap/Sources/PulseBar/DesktopWidgets.swift": {
+    "object": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBar.build/DesktopWidgets.swift.o",
+    "swiftmodule": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBar.build/DesktopWidgets~partial.swiftmodule",
+    "swift-dependencies": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBar.build/DesktopWidgets.swiftdeps",
+    "diagnostics": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBar.build/DesktopWidgets.dia"
+  },
+  "/Users/chughtai/Developer/mac_swap/Sources/PulseBar/EngineFactory.swift": {
+    "object": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBar.build/EngineFactory.swift.o",
+    "swiftmodule": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBar.build/EngineFactory~partial.swiftmodule",
+    "swift-dependencies": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBar.build/EngineFactory.swiftdeps",
+    "diagnostics": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBar.build/EngineFactory.dia"
+  },
+  "/Users/chughtai/Developer/mac_swap/Sources/PulseBar/Notifier.swift": {
+    "object": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBar.build/Notifier.swift.o",
+    "swiftmodule": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBar.build/Notifier~partial.swiftmodule",
+    "swift-dependencies": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBar.build/Notifier.swiftdeps",
+    "diagnostics": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBar.build/Notifier.dia"
+  },
+  "/Users/chughtai/Developer/mac_swap/Sources/PulseBar/PreviewEngine.swift": {
+    "object": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBar.build/PreviewEngine.swift.o",
+    "swiftmodule": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBar.build/PreviewEngine~partial.swiftmodule",
+    "swift-dependencies": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBar.build/PreviewEngine.swiftdeps",
+    "diagnostics": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBar.build/PreviewEngine.dia"
+  },
+  "/Users/chughtai/Developer/mac_swap/Sources/PulseBar/ProcessesCard.swift": {
+    "object": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBar.build/ProcessesCard.swift.o",
+    "swiftmodule": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBar.build/ProcessesCard~partial.swiftmodule",
+    "swift-dependencies": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBar.build/ProcessesCard.swiftdeps",
+    "diagnostics": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBar.build/ProcessesCard.dia"
+  },
+  "/Users/chughtai/Developer/mac_swap/Sources/PulseBar/PulseBarApp.swift": {
+    "object": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBar.build/PulseBarApp.swift.o",
+    "swiftmodule": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBar.build/PulseBarApp~partial.swiftmodule",
+    "swift-dependencies": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBar.build/PulseBarApp.swiftdeps",
+    "diagnostics": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBar.build/PulseBarApp.dia"
+  },
+  "/Users/chughtai/Developer/mac_swap/Sources/PulseBar/SettingsView.swift": {
+    "object": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBar.build/SettingsView.swift.o",
+    "swiftmodule": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBar.build/SettingsView~partial.swiftmodule",
+    "swift-dependencies": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBar.build/SettingsView.swiftdeps",
+    "diagnostics": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBar.build/SettingsView.dia"
+  },
+  "/Users/chughtai/Developer/mac_swap/Sources/PulseBar/Snapshotter.swift": {
+    "object": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBar.build/Snapshotter.swift.o",
+    "swiftmodule": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBar.build/Snapshotter~partial.swiftmodule",
+    "swift-dependencies": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBar.build/Snapshotter.swiftdeps",
+    "diagnostics": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBar.build/Snapshotter.dia"
+  },
+  "/Users/chughtai/Developer/mac_swap/Sources/PulseBar/StatusItem.swift": {
+    "object": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBar.build/StatusItem.swift.o",
+    "swiftmodule": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBar.build/StatusItem~partial.swiftmodule",
+    "swift-dependencies": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBar.build/StatusItem.swiftdeps",
+    "diagnostics": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBar.build/StatusItem.dia"
+  },
+  "/Users/chughtai/Developer/mac_swap/Sources/PulseBar/Theme.swift": {
+    "object": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBar.build/Theme.swift.o",
+    "swiftmodule": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBar.build/Theme~partial.swiftmodule",
+    "swift-dependencies": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBar.build/Theme.swiftdeps",
+    "diagnostics": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBar.build/Theme.dia"
+  }
+}

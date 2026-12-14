@@ -1,0 +1,61 @@
+{
+  "": {
+    "swift-dependencies": "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetrics.build/master.swiftdeps"
+  },
+  "/Users/chughtai/Developer/mac_swap/Sources/SystemMetrics/AppDirectory.swift": {
+    "dependencies": "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetrics.build/AppDirectory.d",
+    "object": "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetrics.build/AppDirectory.swift.o",
+    "swiftmodule": "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetrics.build/AppDirectory~partial.swiftmodule",
+    "swift-dependencies": "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetrics.build/AppDirectory.swiftdeps",
+    "diagnostics": "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetrics.build/AppDirectory.dia"
+  },
+  "/Users/chughtai/Developer/mac_swap/Sources/SystemMetrics/CPUSampler.swift": {
+    "dependencies": "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetrics.build/CPUSampler.d",
+    "object": "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetrics.build/CPUSampler.swift.o",
+    "swiftmodule": "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetrics.build/CPUSampler~partial.swiftmodule",
+    "swift-dependencies": "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetrics.build/CPUSampler.swiftdeps",
+    "diagnostics": "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetrics.build/CPUSampler.dia"
+  },
+  "/Users/chughtai/Developer/mac_swap/Sources/SystemMetrics/DiskSampler.swift": {
+    "dependencies": "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetrics.build/DiskSampler.d",
+    "object": "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetrics.build/DiskSampler.swift.o",
+    "swiftmodule": "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetrics.build/DiskSampler~partial.swiftmodule",
+    "swift-dependencies": "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetrics.build/DiskSampler.swiftdeps",
+    "diagnostics": "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetrics.build/DiskSampler.dia"
+  },
+  "/Users/chughtai/Developer/mac_swap/Sources/SystemMetrics/MemorySampler.swift": {
+    "dependencies": "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetrics.build/MemorySampler.d",
+    "object": "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetrics.build/MemorySampler.swift.o",
+    "swiftmodule": "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetrics.build/MemorySampler~partial.swiftmodule",
+    "swift-dependencies": "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetrics.build/MemorySampler.swiftdeps",
+    "diagnostics": "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetrics.build/MemorySampler.dia"
+  },
+  "/Users/chughtai/Developer/mac_swap/Sources/SystemMetrics/MetricsMath.swift": {
+    "dependencies": "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetrics.build/MetricsMath.d",
+    "object": "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetrics.build/MetricsMath.swift.o",
+    "swiftmodule": "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetrics.build/MetricsMath~partial.swiftmodule",
+    "swift-dependencies": "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetrics.build/MetricsMath.swiftdeps",
+    "diagnostics": "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetrics.build/MetricsMath.dia"
+  },
+  "/Users/chughtai/Developer/mac_swap/Sources/SystemMetrics/ProcessSampler.swift": {
+    "dependencies": "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetrics.build/ProcessSampler.d",
+    "object": "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetrics.build/ProcessSampler.swift.o",
+    "swiftmodule": "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetrics.build/ProcessSampler~partial.swiftmodule",
+    "swift-dependencies": "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetrics.build/ProcessSampler.swiftdeps",
+    "diagnostics": "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetrics.build/ProcessSampler.dia"
+  },
+  "/Users/chughtai/Developer/mac_swap/Sources/SystemMetrics/Sysctl.swift": {
+    "dependencies": "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetrics.build/Sysctl.d",
+    "object": "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetrics.build/Sysctl.swift.o",
+    "swiftmodule": "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetrics.build/Sysctl~partial.swiftmodule",
+    "swift-dependencies": "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetrics.build/Sysctl.swiftdeps",
+    "diagnostics": "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetrics.build/Sysctl.dia"
+  },
+  "/Users/chughtai/Developer/mac_swap/Sources/SystemMetrics/SystemSampler.swift": {
+    "dependencies": "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetrics.build/SystemSampler.d",
+    "object": "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetrics.build/SystemSampler.swift.o",
+    "swiftmodule": "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetrics.build/SystemSampler~partial.swiftmodule",
+    "swift-dependencies": "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetrics.build/SystemSampler.swiftdeps",
+    "diagnostics": "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetrics.build/SystemSampler.dia"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "": {
+    "swift-dependencies": "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetricsTests.build/master.swiftdeps"
+  },
+  "/Users/chughtai/Developer/mac_swap/Tests/SystemMetricsTests/MetricsMathTests.swift": {
+    "dependencies": "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetricsTests.build/MetricsMathTests.d",
+    "object": "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetricsTests.build/MetricsMathTests.swift.o",
+    "swiftmodule": "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetricsTests.build/MetricsMathTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetricsTests.build/MetricsMathTests.swiftdeps",
+    "diagnostics": "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetricsTests.build/MetricsMathTests.dia"
+  },
+  "/Users/chughtai/Developer/mac_swap/Tests/SystemMetricsTests/SystemSamplerTests.swift": {
+    "dependencies": "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetricsTests.build/SystemSamplerTests.d",
+    "object": "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetricsTests.build/SystemSamplerTests.swift.o",
+    "swiftmodule": "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetricsTests.build/SystemSamplerTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetricsTests.build/SystemSamplerTests.swiftdeps",
+    "diagnostics": "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetricsTests.build/SystemSamplerTests.dia"
+  }
+}

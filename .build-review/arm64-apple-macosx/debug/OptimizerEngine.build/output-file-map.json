@@ -1,0 +1,47 @@
+{
+  "": {
+    "swift-dependencies": "/Users/chughtai/Developer/mac_swap/.build-review/arm64-apple-macosx/debug/OptimizerEngine.build/master.swiftdeps"
+  },
+  "/Users/chughtai/Developer/mac_swap/Sources/OptimizerEngine/OptimizationPolicy.swift": {
+    "dependencies": "/Users/chughtai/Developer/mac_swap/.build-review/arm64-apple-macosx/debug/OptimizerEngine.build/OptimizationPolicy.d",
+    "object": "/Users/chughtai/Developer/mac_swap/.build-review/arm64-apple-macosx/debug/OptimizerEngine.build/OptimizationPolicy.swift.o",
+    "swiftmodule": "/Users/chughtai/Developer/mac_swap/.build-review/arm64-apple-macosx/debug/OptimizerEngine.build/OptimizationPolicy~partial.swiftmodule",
+    "swift-dependencies": "/Users/chughtai/Developer/mac_swap/.build-review/arm64-apple-macosx/debug/OptimizerEngine.build/OptimizationPolicy.swiftdeps",
+    "diagnostics": "/Users/chughtai/Developer/mac_swap/.build-review/arm64-apple-macosx/debug/OptimizerEngine.build/OptimizationPolicy.dia"
+  },
+  "/Users/chughtai/Developer/mac_swap/Sources/OptimizerEngine/OptimizerEngine.swift": {
+    "dependencies": "/Users/chughtai/Developer/mac_swap/.build-review/arm64-apple-macosx/debug/OptimizerEngine.build/OptimizerEngine.d",
+    "object": "/Users/chughtai/Developer/mac_swap/.build-review/arm64-apple-macosx/debug/OptimizerEngine.build/OptimizerEngine.swift.o",
+    "swiftmodule": "/Users/chughtai/Developer/mac_swap/.build-review/arm64-apple-macosx/debug/OptimizerEngine.build/OptimizerEngine~partial.swiftmodule",
+    "swift-dependencies": "/Users/chughtai/Developer/mac_swap/.build-review/arm64-apple-macosx/debug/OptimizerEngine.build/OptimizerEngine.swiftdeps",
+    "diagnostics": "/Users/chughtai/Developer/mac_swap/.build-review/arm64-apple-macosx/debug/OptimizerEngine.build/OptimizerEngine.dia"
+  },
+  "/Users/chughtai/Developer/mac_swap/Sources/OptimizerEngine/Persistence.swift": {
+    "dependencies": "/Users/chughtai/Developer/mac_swap/.build-review/arm64-apple-macosx/debug/OptimizerEngine.build/Persistence.d",
+    "object": "/Users/chughtai/Developer/mac_swap/.build-review/arm64-apple-macosx/debug/OptimizerEngine.build/Persistence.swift.o",
+    "swiftmodule": "/Users/chughtai/Developer/mac_swap/.build-review/arm64-apple-macosx/debug/OptimizerEngine.build/Persistence~partial.swiftmodule",
+    "swift-dependencies": "/Users/chughtai/Developer/mac_swap/.build-review/arm64-apple-macosx/debug/OptimizerEngine.build/Persistence.swiftdeps",
+    "diagnostics": "/Users/chughtai/Developer/mac_swap/.build-review/arm64-apple-macosx/debug/OptimizerEngine.build/Persistence.dia"
+  },
+  "/Users/chughtai/Developer/mac_swap/Sources/OptimizerEngine/StorageCleaner.swift": {
+    "dependencies": "/Users/chughtai/Developer/mac_swap/.build-review/arm64-apple-macosx/debug/OptimizerEngine.build/StorageCleaner.d",
+    "object": "/Users/chughtai/Developer/mac_swap/.build-review/arm64-apple-macosx/debug/OptimizerEngine.build/StorageCleaner.swift.o",
+    "swiftmodule": "/Users/chughtai/Developer/mac_swap/.build-review/arm64-apple-macosx/debug/OptimizerEngine.build/StorageCleaner~partial.swiftmodule",
+    "swift-dependencies": "/Users/chughtai/Developer/mac_swap/.build-review/arm64-apple-macosx/debug/OptimizerEngine.build/StorageCleaner.swiftdeps",
+    "diagnostics": "/Users/chughtai/Developer/mac_swap/.build-review/arm64-apple-macosx/debug/OptimizerEngine.build/StorageCleaner.dia"
+  },
+  "/Users/chughtai/Developer/mac_swap/Sources/OptimizerEngine/SystemActionExecutor.swift": {
+    "dependencies": "/Users/chughtai/Developer/mac_swap/.build-review/arm64-apple-macosx/debug/OptimizerEngine.build/SystemActionExecutor.d",
+    "object": "/Users/chughtai/Developer/mac_swap/.build-review/arm64-apple-macosx/debug/OptimizerEngine.build/SystemActionExecutor.swift.o",
+    "swiftmodule": "/Users/chughtai/Developer/mac_swap/.build-review/arm64-apple-macosx/debug/OptimizerEngine.build/SystemActionExecutor~partial.swiftmodule",
+    "swift-dependencies": "/Users/chughtai/Developer/mac_swap/.build-review/arm64-apple-macosx/debug/OptimizerEngine.build/SystemActionExecutor.swiftdeps",
+    "diagnostics": "/Users/chughtai/Developer/mac_swap/.build-review/arm64-apple-macosx/debug/OptimizerEngine.build/SystemActionExecutor.dia"
+  },
+  "/Users/chughtai/Developer/mac_swap/Sources/OptimizerEngine/SystemCalls.swift": {
+    "dependencies": "/Users/chughtai/Developer/mac_swap/.build-review/arm64-apple-macosx/debug/OptimizerEngine.build/SystemCalls.d",
+    "object": "/Users/chughtai/Developer/mac_swap/.build-review/arm64-apple-macosx/debug/OptimizerEngine.build/SystemCalls.swift.o",
+    "swiftmodule": "/Users/chughtai/Developer/mac_swap/.build-review/arm64-apple-macosx/debug/OptimizerEngine.build/SystemCalls~partial.swiftmodule",
+    "swift-dependencies": "/Users/chughtai/Developer/mac_swap/.build-review/arm64-apple-macosx/debug/OptimizerEngine.build/SystemCalls.swiftdeps",
+    "diagnostics": "/Users/chughtai/Developer/mac_swap/.build-review/arm64-apple-macosx/debug/OptimizerEngine.build/SystemCalls.dia"
+  }
+}

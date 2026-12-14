@@ -1,0 +1,3 @@
+module SystemMetrics {
+    header "/Users/chughtai/Developer/mac_swap/.build-uireview/arm64-apple-macosx/release/SystemMetrics.build/include/SystemMetrics-Swift.h"
+}

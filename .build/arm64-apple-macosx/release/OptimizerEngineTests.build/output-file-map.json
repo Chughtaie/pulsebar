@@ -1,0 +1,49 @@
+{
+  "": {
+    "dependencies": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/OptimizerEngineTests.build/OptimizerEngineTests.d",
+    "object": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/OptimizerEngineTests.build/OptimizerEngineTests.o",
+    "swift-dependencies": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/OptimizerEngineTests.build/master.swiftdeps"
+  },
+  "/Users/chughtai/Developer/mac_swap/Tests/OptimizerEngineTests/EngineTests.swift": {
+    "object": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/OptimizerEngineTests.build/EngineTests.swift.o",
+    "swiftmodule": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/OptimizerEngineTests.build/EngineTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/OptimizerEngineTests.build/EngineTests.swiftdeps",
+    "diagnostics": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/OptimizerEngineTests.build/EngineTests.dia"
+  },
+  "/Users/chughtai/Developer/mac_swap/Tests/OptimizerEngineTests/ExecutorTests.swift": {
+    "object": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/OptimizerEngineTests.build/ExecutorTests.swift.o",
+    "swiftmodule": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/OptimizerEngineTests.build/ExecutorTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/OptimizerEngineTests.build/ExecutorTests.swiftdeps",
+    "diagnostics": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/OptimizerEngineTests.build/ExecutorTests.dia"
+  },
+  "/Users/chughtai/Developer/mac_swap/Tests/OptimizerEngineTests/PersistenceTests.swift": {
+    "object": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/OptimizerEngineTests.build/PersistenceTests.swift.o",
+    "swiftmodule": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/OptimizerEngineTests.build/PersistenceTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/OptimizerEngineTests.build/PersistenceTests.swiftdeps",
+    "diagnostics": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/OptimizerEngineTests.build/PersistenceTests.dia"
+  },
+  "/Users/chughtai/Developer/mac_swap/Tests/OptimizerEngineTests/PolicyTests.swift": {
+    "object": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/OptimizerEngineTests.build/PolicyTests.swift.o",
+    "swiftmodule": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/OptimizerEngineTests.build/PolicyTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/OptimizerEngineTests.build/PolicyTests.swiftdeps",
+    "diagnostics": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/OptimizerEngineTests.build/PolicyTests.dia"
+  },
+  "/Users/chughtai/Developer/mac_swap/Tests/OptimizerEngineTests/ReviewTests.swift": {
+    "object": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/OptimizerEngineTests.build/ReviewTests.swift.o",
+    "swiftmodule": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/OptimizerEngineTests.build/ReviewTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/OptimizerEngineTests.build/ReviewTests.swiftdeps",
+    "diagnostics": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/OptimizerEngineTests.build/ReviewTests.dia"
+  },
+  "/Users/chughtai/Developer/mac_swap/Tests/OptimizerEngineTests/StorageCleanerTests.swift": {
+    "object": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/OptimizerEngineTests.build/StorageCleanerTests.swift.o",
+    "swiftmodule": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/OptimizerEngineTests.build/StorageCleanerTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/OptimizerEngineTests.build/StorageCleanerTests.swiftdeps",
+    "diagnostics": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/OptimizerEngineTests.build/StorageCleanerTests.dia"
+  },
+  "/Users/chughtai/Developer/mac_swap/Tests/OptimizerEngineTests/TestSupport.swift": {
+    "object": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/OptimizerEngineTests.build/TestSupport.swift.o",
+    "swiftmodule": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/OptimizerEngineTests.build/TestSupport~partial.swiftmodule",
+    "swift-dependencies": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/OptimizerEngineTests.build/TestSupport.swiftdeps",
+    "diagnostics": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/OptimizerEngineTests.build/TestSupport.dia"
+  }
+}

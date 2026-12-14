@@ -1,0 +1,13 @@
+{
+  "": {
+    "dependencies": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBarPackageTests.build/PulseBarPackageTests.d",
+    "object": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBarPackageTests.build/PulseBarPackageTests.o",
+    "swift-dependencies": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBarPackageTests.build/master.swiftdeps"
+  },
+  "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBarPackageTests.derived/runner.swift": {
+    "object": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBarPackageTests.build/runner.swift.o",
+    "swiftmodule": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBarPackageTests.build/runner~partial.swiftmodule",
+    "swift-dependencies": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBarPackageTests.build/runner.swiftdeps",
+    "diagnostics": "/Users/chughtai/Developer/mac_swap/.build/arm64-apple-macosx/release/PulseBarPackageTests.build/runner.dia"
+  }
+}

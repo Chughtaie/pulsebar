@@ -1,0 +1,19 @@
+{
+  "": {
+    "dependencies": "/Users/chughtai/Developer/mac_swap/.build-app/arm64-apple-macosx/release/OptimizerCore.build/OptimizerCore.d",
+    "object": "/Users/chughtai/Developer/mac_swap/.build-app/arm64-apple-macosx/release/OptimizerCore.build/OptimizerCore.o",
+    "swift-dependencies": "/Users/chughtai/Developer/mac_swap/.build-app/arm64-apple-macosx/release/OptimizerCore.build/master.swiftdeps"
+  },
+  "/Users/chughtai/Developer/mac_swap/Sources/OptimizerCore/Contracts.swift": {
+    "object": "/Users/chughtai/Developer/mac_swap/.build-app/arm64-apple-macosx/release/OptimizerCore.build/Contracts.swift.o",
+    "swiftmodule": "/Users/chughtai/Developer/mac_swap/.build-app/arm64-apple-macosx/release/OptimizerCore.build/Contracts~partial.swiftmodule",
+    "swift-dependencies": "/Users/chughtai/Developer/mac_swap/.build-app/arm64-apple-macosx/release/OptimizerCore.build/Contracts.swiftdeps",
+    "diagnostics": "/Users/chughtai/Developer/mac_swap/.build-app/arm64-apple-macosx/release/OptimizerCore.build/Contracts.dia"
+  },
+  "/Users/chughtai/Developer/mac_swap/Sources/OptimizerCore/Models.swift": {
+    "object": "/Users/chughtai/Developer/mac_swap/.build-app/arm64-apple-macosx/release/OptimizerCore.build/Models.swift.o",
+    "swiftmodule": "/Users/chughtai/Developer/mac_swap/.build-app/arm64-apple-macosx/release/OptimizerCore.build/Models~partial.swiftmodule",
+    "swift-dependencies": "/Users/chughtai/Developer/mac_swap/.build-app/arm64-apple-macosx/release/OptimizerCore.build/Models.swiftdeps",
+    "diagnostics": "/Users/chughtai/Developer/mac_swap/.build-app/arm64-apple-macosx/release/OptimizerCore.build/Models.dia"
+  }
+}

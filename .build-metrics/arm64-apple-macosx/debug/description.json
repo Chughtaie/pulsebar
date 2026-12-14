@@ -1,0 +1,999 @@
+{
+  "builtTestProducts" : [
+    {
+      "binaryPath" : "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/PulseBarPackageTests.xctest/Contents/MacOS/PulseBarPackageTests",
+      "packagePath" : "/Users/chughtai/Developer/mac_swap",
+      "productName" : "PulseBarPackageTests"
+    }
+  ],
+  "copyCommands" : {
+
+  },
+  "explicitTargetDependencyImportCheckingMode" : {
+    "none" : {
+
+    }
+  },
+  "generatedSourceTargetSet" : [
+
+  ],
+  "pluginDescriptions" : [
+
+  ],
+  "swiftCommands" : {
+    "C.OptimizerCore-arm64-apple-macosx28.0-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/OptimizerCore.build/sources",
+      "importPath" : "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/chughtai/Developer/mac_swap/Sources/OptimizerCore/Contracts.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/chughtai/Developer/mac_swap/Sources/OptimizerCore/Models.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/OptimizerCore.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "OptimizerCore",
+      "moduleOutputPath" : "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/Modules/OptimizerCore.swiftmodule",
+      "objects" : [
+        "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/OptimizerCore.build/Contracts.swift.o",
+        "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/OptimizerCore.build/Models.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx14.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j8",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/OptimizerCore.build/include/OptimizerCore-Swift.h",
+        "-swift-version",
+        "5",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.0.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.0.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "mac_swap"
+      ],
+      "outputFileMapPath" : "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/OptimizerCore.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/OptimizerCore.build/Contracts.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/OptimizerCore.build/Models.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/Modules/OptimizerCore.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/chughtai/Developer/mac_swap/Sources/OptimizerCore/Contracts.swift",
+        "/Users/chughtai/Developer/mac_swap/Sources/OptimizerCore/Models.swift"
+      ],
+      "tempsPath" : "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/OptimizerCore.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.PulseBarPackageTests-arm64-apple-macosx28.0-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/PulseBarPackageTests.build/sources",
+      "importPath" : "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/PulseBarPackageTests.derived/runner.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/Modules/SystemMetricsTests.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/PulseBarPackageTests.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "PulseBarPackageTests",
+      "moduleOutputPath" : "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/Modules/PulseBarPackageTests.swiftmodule",
+      "objects" : [
+        "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/PulseBarPackageTests.build/runner.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx14.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-Xfrontend",
+        "-enable-cross-import-overlays",
+        "-j8",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/PulseBarPackageTests.build/include/PulseBarPackageTests-Swift.h",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.0.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.0.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "mac_swap"
+      ],
+      "outputFileMapPath" : "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/PulseBarPackageTests.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/PulseBarPackageTests.build/runner.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/Modules/PulseBarPackageTests.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/PulseBarPackageTests.derived/runner.swift"
+      ],
+      "tempsPath" : "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/PulseBarPackageTests.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.SystemMetrics-arm64-apple-macosx28.0-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetrics.build/sources",
+      "importPath" : "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/chughtai/Developer/mac_swap/Sources/SystemMetrics/AppDirectory.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/chughtai/Developer/mac_swap/Sources/SystemMetrics/CPUSampler.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/chughtai/Developer/mac_swap/Sources/SystemMetrics/DiskSampler.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/chughtai/Developer/mac_swap/Sources/SystemMetrics/MemorySampler.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/chughtai/Developer/mac_swap/Sources/SystemMetrics/MetricsMath.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/chughtai/Developer/mac_swap/Sources/SystemMetrics/ProcessSampler.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/chughtai/Developer/mac_swap/Sources/SystemMetrics/Sysctl.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/chughtai/Developer/mac_swap/Sources/SystemMetrics/SystemSampler.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/Modules/OptimizerCore.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetrics.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "SystemMetrics",
+      "moduleOutputPath" : "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/Modules/SystemMetrics.swiftmodule",
+      "objects" : [
+        "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetrics.build/AppDirectory.swift.o",
+        "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetrics.build/CPUSampler.swift.o",
+        "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetrics.build/DiskSampler.swift.o",
+        "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetrics.build/MemorySampler.swift.o",
+        "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetrics.build/MetricsMath.swift.o",
+        "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetrics.build/ProcessSampler.swift.o",
+        "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetrics.build/Sysctl.swift.o",
+        "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetrics.build/SystemSampler.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx14.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j8",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetrics.build/include/SystemMetrics-Swift.h",
+        "-swift-version",
+        "5",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.0.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.0.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "mac_swap"
+      ],
+      "outputFileMapPath" : "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetrics.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetrics.build/AppDirectory.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetrics.build/CPUSampler.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetrics.build/DiskSampler.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetrics.build/MemorySampler.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetrics.build/MetricsMath.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetrics.build/ProcessSampler.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetrics.build/Sysctl.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetrics.build/SystemSampler.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/Modules/SystemMetrics.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/chughtai/Developer/mac_swap/Sources/SystemMetrics/AppDirectory.swift",
+        "/Users/chughtai/Developer/mac_swap/Sources/SystemMetrics/CPUSampler.swift",
+        "/Users/chughtai/Developer/mac_swap/Sources/SystemMetrics/DiskSampler.swift",
+        "/Users/chughtai/Developer/mac_swap/Sources/SystemMetrics/MemorySampler.swift",
+        "/Users/chughtai/Developer/mac_swap/Sources/SystemMetrics/MetricsMath.swift",
+        "/Users/chughtai/Developer/mac_swap/Sources/SystemMetrics/ProcessSampler.swift",
+        "/Users/chughtai/Developer/mac_swap/Sources/SystemMetrics/Sysctl.swift",
+        "/Users/chughtai/Developer/mac_swap/Sources/SystemMetrics/SystemSampler.swift"
+      ],
+      "tempsPath" : "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetrics.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.SystemMetricsTests-arm64-apple-macosx28.0-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetricsTests.build/sources",
+      "importPath" : "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/chughtai/Developer/mac_swap/Tests/SystemMetricsTests/MetricsMathTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/chughtai/Developer/mac_swap/Tests/SystemMetricsTests/SystemSamplerTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/Modules/SystemMetrics.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetricsTests.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "SystemMetricsTests",
+      "moduleOutputPath" : "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/Modules/SystemMetricsTests.swiftmodule",
+      "objects" : [
+        "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetricsTests.build/MetricsMathTests.swift.o",
+        "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetricsTests.build/SystemSamplerTests.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx14.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-Xfrontend",
+        "-enable-cross-import-overlays",
+        "-j8",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-swift-version",
+        "5",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.0.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.0.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "mac_swap"
+      ],
+      "outputFileMapPath" : "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetricsTests.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetricsTests.build/MetricsMathTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetricsTests.build/SystemSamplerTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/Modules/SystemMetricsTests.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/chughtai/Developer/mac_swap/Tests/SystemMetricsTests/MetricsMathTests.swift",
+        "/Users/chughtai/Developer/mac_swap/Tests/SystemMetricsTests/SystemSamplerTests.swift"
+      ],
+      "tempsPath" : "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetricsTests.build",
+      "wholeModuleOptimization" : false
+    }
+  },
+  "swiftFrontendCommands" : {
+
+  },
+  "swiftTargetScanArgs" : {
+    "OptimizerCore" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "OptimizerCore",
+      "-package-name",
+      "mac_swap",
+      "-c",
+      "/Users/chughtai/Developer/mac_swap/Sources/OptimizerCore/Contracts.swift",
+      "/Users/chughtai/Developer/mac_swap/Sources/OptimizerCore/Models.swift",
+      "-I",
+      "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx14.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j8",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/OptimizerCore.build/include/OptimizerCore-Swift.h",
+      "-swift-version",
+      "5",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.0.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.0.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "mac_swap",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ],
+    "PulseBarPackageTests" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "PulseBarPackageTests",
+      "-package-name",
+      "mac_swap",
+      "-c",
+      "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/PulseBarPackageTests.derived/runner.swift",
+      "-I",
+      "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx14.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-Xfrontend",
+      "-enable-cross-import-overlays",
+      "-j8",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/PulseBarPackageTests.build/include/PulseBarPackageTests-Swift.h",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.0.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.0.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "mac_swap",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ],
+    "SystemMetrics" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "SystemMetrics",
+      "-package-name",
+      "mac_swap",
+      "-c",
+      "/Users/chughtai/Developer/mac_swap/Sources/SystemMetrics/AppDirectory.swift",
+      "/Users/chughtai/Developer/mac_swap/Sources/SystemMetrics/CPUSampler.swift",
+      "/Users/chughtai/Developer/mac_swap/Sources/SystemMetrics/DiskSampler.swift",
+      "/Users/chughtai/Developer/mac_swap/Sources/SystemMetrics/MemorySampler.swift",
+      "/Users/chughtai/Developer/mac_swap/Sources/SystemMetrics/MetricsMath.swift",
+      "/Users/chughtai/Developer/mac_swap/Sources/SystemMetrics/ProcessSampler.swift",
+      "/Users/chughtai/Developer/mac_swap/Sources/SystemMetrics/Sysctl.swift",
+      "/Users/chughtai/Developer/mac_swap/Sources/SystemMetrics/SystemSampler.swift",
+      "-I",
+      "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx14.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j8",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetrics.build/include/SystemMetrics-Swift.h",
+      "-swift-version",
+      "5",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.0.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.0.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "mac_swap",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ],
+    "SystemMetricsTests" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "SystemMetricsTests",
+      "-package-name",
+      "mac_swap",
+      "-c",
+      "/Users/chughtai/Developer/mac_swap/Tests/SystemMetricsTests/MetricsMathTests.swift",
+      "/Users/chughtai/Developer/mac_swap/Tests/SystemMetricsTests/SystemSamplerTests.swift",
+      "-I",
+      "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx14.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-Xfrontend",
+      "-enable-cross-import-overlays",
+      "-j8",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-swift-version",
+      "5",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.0.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.0.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "mac_swap",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ]
+  },
+  "targetDependencyMap" : {
+    "OptimizerCore" : [
+
+    ],
+    "PulseBarPackageTests" : [
+      "SystemMetricsTests",
+      "SystemMetrics",
+      "OptimizerCore"
+    ],
+    "SystemMetrics" : [
+      "OptimizerCore"
+    ],
+    "SystemMetricsTests" : [
+      "SystemMetrics",
+      "OptimizerCore"
+    ]
+  },
+  "testDiscoveryCommands" : {
+
+  },
+  "testEntryPointCommands" : {
+    "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/PulseBarPackageTests.derived/runner.swift" : {
+      "inputs" : [
+
+      ],
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/PulseBarPackageTests.derived/runner.swift"
+        }
+      ]
+    }
+  },
+  "traitConfiguration" : {
+    "default" : {
+
+    }
+  },
+  "writeCommands" : {
+    "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/OptimizerCore.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/chughtai/Developer/mac_swap/Sources/OptimizerCore/Contracts.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/chughtai/Developer/mac_swap/Sources/OptimizerCore/Models.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/OptimizerCore.build/sources"
+    },
+    "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/PulseBarPackageTests.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/PulseBarPackageTests.derived/runner.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/PulseBarPackageTests.build/sources"
+    },
+    "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/PulseBarPackageTests.product/Objects.LinkFileList" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/OptimizerCore.build/Contracts.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/OptimizerCore.build/Models.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/PulseBarPackageTests.build/runner.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetrics.build/AppDirectory.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetrics.build/CPUSampler.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetrics.build/DiskSampler.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetrics.build/MemorySampler.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetrics.build/MetricsMath.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetrics.build/ProcessSampler.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetrics.build/Sysctl.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetrics.build/SystemSampler.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetricsTests.build/MetricsMathTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetricsTests.build/SystemSamplerTests.swift.o"
+        }
+      ],
+      "outputFilePath" : "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/PulseBarPackageTests.product/Objects.LinkFileList"
+    },
+    "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetrics.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/chughtai/Developer/mac_swap/Sources/SystemMetrics/AppDirectory.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/chughtai/Developer/mac_swap/Sources/SystemMetrics/CPUSampler.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/chughtai/Developer/mac_swap/Sources/SystemMetrics/DiskSampler.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/chughtai/Developer/mac_swap/Sources/SystemMetrics/MemorySampler.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/chughtai/Developer/mac_swap/Sources/SystemMetrics/MetricsMath.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/chughtai/Developer/mac_swap/Sources/SystemMetrics/ProcessSampler.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/chughtai/Developer/mac_swap/Sources/SystemMetrics/Sysctl.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/chughtai/Developer/mac_swap/Sources/SystemMetrics/SystemSampler.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetrics.build/sources"
+    },
+    "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetricsTests.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/chughtai/Developer/mac_swap/Tests/SystemMetricsTests/MetricsMathTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/chughtai/Developer/mac_swap/Tests/SystemMetricsTests/SystemSamplerTests.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/SystemMetricsTests.build/sources"
+    },
+    "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt" : {
+      "alwaysOutOfDate" : true,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<swift-get-version>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+        }
+      ],
+      "outputFilePath" : "/Users/chughtai/Developer/mac_swap/.build-metrics/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+    }
+  }
+}
